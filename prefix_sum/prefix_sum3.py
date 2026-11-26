@@ -1,9 +1,12 @@
+#The goal is to find the length of the longest
+#contiguous subarray whose sum equals k = 3.
+
 arr = [1, 2, 3, 1, 1, 1, 1]
 k = 3
 prefix_sum = 0
 max_len = 0
 
-mp = {}
+mp = {} #hash map / prefix map / prefix index
 
 for i in range(len(arr)):
     prefix_sum += arr[i]
