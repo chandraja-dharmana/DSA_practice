@@ -1,5 +1,3 @@
-# this will work if we need only length of the longest subarray
-# it won't work if we need the actual subarray
 
 arr = [2, 5, 1, 10, 10]
 k = 14
@@ -10,6 +8,8 @@ max_len=0
 sum_arr=0
 max_l=0
 max_r=0
+
+# length of sliding window is r-l+1
 
 for r in range(len_arr):
     sum_arr=sum_arr+arr[r]

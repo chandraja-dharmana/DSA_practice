@@ -1,3 +1,5 @@
+###Ignore this, duplicate of two_pointer1.py
+
 arr = [1, 2, 3, 4, 5]
 k = 7
 len_arr=len(arr)
